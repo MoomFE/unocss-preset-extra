@@ -68,7 +68,7 @@
     "postcss": "^8.5.6",
     "postcss-js": "^4.0.1",
     "rollup": "^4.44.1",
-    "rollup-plugin-dts": "^6.2.1",
+    "rollup-plugin-dts": "^6.5.1",
     "tsx": "^4.23.0",
     "typescript": "^5.9.3",
     "unocss": "^66.1.3",
