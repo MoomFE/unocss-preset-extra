@@ -54,8 +54,8 @@ importers:
         specifier: ^4.17.21
         version: 4.17.21
       mixte:
-        specifier: ^3.6.1
-        version: 3.6.1
+        specifier: ^3.7.1
+        version: 3.7.1
       pnpm:
         specifier: ^10.14.0
         version: 10.14.0
@@ -2104,8 +2104,8 @@ packages:
     resolution: {integrity: sha512-G6T0ZX48xgozx7587koeX9Ys2NYy6Gmv//P89sEte9V9whIapMNF4idKxnW2QtCcLiTWlb/wfCabAtAFWhhBow==}
     engines: {node: '>=16 || 14 >=14.17'}
 
-  mixte@3.6.1:
-    resolution: {integrity: sha512-UMk7xKssb1eCanFhYBtbpZiUfmhWseu1gnnOVrJNKrVSf2FfpjuAanIl1ZpOdq6pyLYt3A/OmNU4t8KJF5T6bg==}
+  mixte@3.7.1:
+    resolution: {integrity: sha512-elbKA7qN0WON2JR72OFMLPJXXd4w+tMDnzLiCSrx2nrs2/yDjmRJAessENqNgeUxXQ/o13YeNsGolc0NZaYhRg==}
 
   mlly@1.7.3:
     resolution: {integrity: sha512-xUsx5n/mN0uQf4V548PKQ+YShA4/IW0KI1dZhrNrPCLG+xizETbHTkOa1f8/xut9JRPp8kQuMnz0oqwkTiLo/A==}
@@ -5169,7 +5169,7 @@ snapshots:
     dependencies:
       brace-expansion: 2.0.1
 
-  mixte@3.6.1: {}
+  mixte@3.7.1: {}
 
   mlly@1.7.3:
     dependencies:
